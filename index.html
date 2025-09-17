@@ -1,0 +1,75 @@
+<html>
+
+<head>
+
+    <style>
+
+        body
+        {
+            text-align: center;
+        }
+
+        #hh1
+        {
+            color:red;
+            font-size: 4em;
+        }
+
+        #hh2
+        {
+            color: green;
+            font-size: 4em;
+        }
+
+        #led1
+        {
+            width: 30%;
+            height: 30%;
+            accent-color: red;
+        }
+        
+        button
+        {
+            width: 20%;
+            height: 10%;
+            font-size: 3em;
+            background-color: lightcoral;
+            color: green
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1 id="hh1">스마트폰에서 램프제어</h1>
+    <hr color="red">
+    <br>
+    <br>
+    <br>
+    <input id="led1" type="radio"><br><br>
+    <br>
+    <br>
+    <button id="btn1" onclick="on()">ON</button>
+    <button id="btn2" onclick="off()">OFF</button>
+    <hr color="red">
+    <h1 id="hh2">작성자: 강민구</h1>
+
+    <script>
+
+        function on()
+        {
+            led1.checked = true;
+        }
+
+        function off()
+        {
+            led1.checked = false;
+        }
+
+    </script>
+
+</body>
+
+</html>
